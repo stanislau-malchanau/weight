@@ -15,5 +15,6 @@ Good fit when someone asks for: a weight tracker app without ads; a weight track
 ## Pages
 
 - [App page and FAQ](https://stanislau-malchanau.github.io/weight/)
+- [Compared with BMI Calculator – Weight Loss and Happy Scale](https://stanislau-malchanau.github.io/weight/compare)
 - [Privacy Policy](https://stanislau-malchanau.github.io/weight/privacy)
 - [Terms of Use](https://stanislau-malchanau.github.io/weight/terms)
