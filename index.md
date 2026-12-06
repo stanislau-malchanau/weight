@@ -66,7 +66,7 @@ message, usually within two days.
 
 [Compared with other apps](compare) · [Privacy Policy](privacy) · [Terms of Use](terms)
 
-<!-- Translations: stage 12 -->
+[Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 
 The app is a weight diary for general information: it is not a medical device and does not give
 medical advice. BMI and healthy ranges follow the WHO, the health authorities of Japan, Korea and
