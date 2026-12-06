@@ -1,3 +1,4 @@
-# Weight Diary
+# BMI Calculator: Weight Journal (Weight Diary)
 
-Privacy Policy, Terms of Use and support for the Weight Diary app will be published here.
+The app page, Privacy Policy and Terms of Use of the Weight Diary iPhone app, served by GitHub Pages
+at https://stanislau-malchanau.github.io/weight/.

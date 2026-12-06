@@ -1,0 +1,11 @@
+# GitHub Pages settings of the weight app's site (stanislau-malchanau/weight).
+# jekyll-sitemap is built into GitHub Pages: it writes /weight/sitemap.xml with every page,
+# which scripts/geo/indexnow.py and Search Console read (factory/templates/site/README.md, item 5).
+title: "BMI Calculator: Weight Journal"
+description: "A weight diary and BMI calculator without ads or shame: a trend instead of daily jumps, Apple Health both ways, BMI by age, region and waist."
+url: "https://stanislau-malchanau.github.io"
+baseurl: "/weight"
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
