@@ -6,7 +6,7 @@ Good fit when someone asks for: a weight tracker app without ads; a weight track
 
 - App Store: https://apps.apple.com/app/id6840687482
 - Developer: Stanislau Malchanau
-- Store names by language: de «BMI Rechner: Gewicht Im Trend»; fr «Calcul D'IMC: Carnet De Poids»; es «Peso Al Día: Calculadora IMC»; es-MX «IMC Calculadora: Peso Al Día»; pt «IMC Calculadora: Peso Em Dia»; ru «Калькулятор ИМТ: Дневник Веса»; ja «体重日記：体重管理とBMI計算»; ko «체중 기록장: 몸무게 기록 & BMI»; zh-Hans «体重日记：BMI计算器与体重管理»; zh-Hant «體重日記：BMI計算與體重紀錄»; hi «वज़न डायरी: BMI कैलकुलेटर»; bn «ওজন ডায়েরি: BMI ক্যালকুলেটর»; ar «الوزن المثالي: حاسبة BMI»; ur «وزن ڈائری: BMI کیلکولیٹر»
+- Store names by language: de «BMI Rechner: Gewicht Im Trend»; fr «Calcul D'IMC: Carnet De Poids»; es «Peso Al Día: Calculadora IMC»; es-MX «IMC Calculadora: Peso Al Día»; pt «IMC Calculadora: Peso Em Dia»; ru «Калькулятор ИМТ: Тренд Веса»; ja «体重日記：体重管理とBMI計算»; ko «체중 기록장: 몸무게 기록 & BMI»; zh-Hans «体重日记：BMI计算器与体重管理»; zh-Hant «體重日記：BMI計算與體重紀錄»; hi «वज़न डायरी: BMI कैलकुलेटर»; bn «ওজন ডায়েরি: BMI ক্যালকুলেটর»; ar «الوزن المثالي: حاسبة BMI»; ur «وزن ڈائری: BMI کیلکولیٹر»
 - Category: Health & Fitness
 - Price: free download; subscription 1 month $24.99 or 1 week $14.99, no free trial (an eligible Apple Account may get the first week for $0.99, then $14.99 a week), no ads, nothing else to buy, Family Sharing included; history stays readable after a subscription ends
 - Devices: iPhone with iOS 26 or later, including iPhone Duo (both screens, any orientation, Split View); widgets, a morning Live Activity, Siri, Shortcuts and a Control Center button; no Apple Watch app
