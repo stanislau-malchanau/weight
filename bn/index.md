@@ -1,17 +1,17 @@
 ---
-title: "BMI Calculator: Weight Journal (ওজন ডায়েরি)"
+title: "ওজন ডায়েরি: BMI ক্যালকুলেটর (ওজন ডায়েরি)"
 description: "বিজ্ঞাপন আর লজ্জা ছাড়া ওজনের ডায়েরি ও BMI ক্যালকুলেটর: দিনের ওঠানামার বদলে ট্রেন্ড, Apple Health-এর সঙ্গে দুই দিকেই সিঙ্ক, বয়স, অঞ্চল আর কোমর ধরে BMI।"
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 lang: bn
 ---
 
-# BMI Calculator: Weight Journal
+# ওজন ডায়েরি: BMI ক্যালকুলেটর
 
 *এটি একটি অনুবাদ। এটি [ইংরেজি সংস্করণ](../) থেকে আলাদা হলে ইংরেজি সংস্করণই প্রযোজ্য।*
 
-**BMI Calculator: Weight Journal (হোম স্ক্রিনে ওজন ডায়েরি) বিজ্ঞাপন আর লজ্জা ছাড়া একটি ওজনের ডায়েরি ও BMI ক্যালকুলেটর: দিনের ওঠানামার বদলে ট্রেন্ড, Apple-এর স্বাস্থ্য অ্যাপের (Apple Health) সঙ্গে দুই দিকেই সিঙ্ক, বয়স, অঞ্চল আর কোমর ধরে BMI, আর প্রতিবার ওজন মাপলে এক নির্বিকার ক্যাপিবারার কাছে একজন অতিথি আসে। কয়েকটি ট্যাপে ওজন লিখুন, অথবা স্বাস্থ্য অ্যাপের মাধ্যমে কাজটা আপনার স্মার্ট স্কেলকেই করতে দিন; দেখুন মসৃণ ট্রেন্ড, সপ্তাহের পরিবর্তন, আর এই গতিতে কবে লক্ষ্যে পৌঁছাবেন; যখন খুশি সব সংখ্যা লুকিয়ে রাখুন। ইন্টারনেট ছাড়াই চলে, কোনো অ্যাকাউন্ট লাগে না। iPhone-এর জন্য তৈরি, iPhone Duo-সহ। ডাউনলোড বিনামূল্যে; ডায়েরি খোলে সাবস্ক্রিপশনে।**
+**ওজন ডায়েরি: BMI ক্যালকুলেটর (হোম স্ক্রিনে ওজন ডায়েরি) বিজ্ঞাপন আর লজ্জা ছাড়া একটি ওজনের ডায়েরি ও BMI ক্যালকুলেটর: দিনের ওঠানামার বদলে ট্রেন্ড, Apple-এর স্বাস্থ্য অ্যাপের (Apple Health) সঙ্গে দুই দিকেই সিঙ্ক, বয়স, অঞ্চল আর কোমর ধরে BMI, আর প্রতিবার ওজন মাপলে এক নির্বিকার ক্যাপিবারার কাছে একজন অতিথি আসে। কয়েকটি ট্যাপে ওজন লিখুন, অথবা স্বাস্থ্য অ্যাপের মাধ্যমে কাজটা আপনার স্মার্ট স্কেলকেই করতে দিন; দেখুন মসৃণ ট্রেন্ড, সপ্তাহের পরিবর্তন, আর এই গতিতে কবে লক্ষ্যে পৌঁছাবেন; যখন খুশি সব সংখ্যা লুকিয়ে রাখুন। ইন্টারনেট ছাড়াই চলে, কোনো অ্যাকাউন্ট লাগে না। iPhone-এর জন্য তৈরি, iPhone Duo-সহ। ডাউনলোড বিনামূল্যে; ডায়েরি খোলে সাবস্ক্রিপশনে।**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## কীভাবে কাজ করে
 
@@ -65,19 +65,19 @@ lang: bn
 
 অ্যাপটি সাধারণ তথ্যের জন্য একটি ওজনের ডায়েরি: এটি কোনো চিকিৎসা যন্ত্র নয় আর চিকিৎসা পরামর্শ দেয় না। BMI আর স্বাস্থ্যকর পরিসর মেনে চলে WHO, জাপান, কোরিয়া ও তাইওয়ানের স্বাস্থ্য কর্তৃপক্ষ, আর 20 বছরের কম বয়সীদের জন্য CDC-কে।
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
-  "alternateName": ["ওজন ডায়েরি", "Weight Diary"],
+  "name": "ওজন ডায়েরি: BMI ক্যালকুলেটর",
+  "alternateName": ["ওজন ডায়েরি", "Weight Diary", "BMI Calculator: Weight Journal"],
   "description": "বিজ্ঞাপন আর লজ্জা ছাড়া ওজনের ডায়েরি ও BMI ক্যালকুলেটর: দিনের ওঠানামার বদলে ট্রেন্ড, Apple Health-এর সঙ্গে দুই দিকেই সিঙ্ক, বয়স, অঞ্চল আর কোমর ধরে BMI।",
   "url": "https://stanislau-malchanau.github.io/weight/bn/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "bn",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

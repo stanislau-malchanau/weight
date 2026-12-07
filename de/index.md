@@ -1,17 +1,17 @@
 ---
-title: "BMI Calculator: Weight Journal"
+title: "BMI Rechner: Gewicht Im Trend"
 description: "Ein Gewichtstagebuch und BMI-Rechner ohne Werbung und ohne Scham: ein Trend statt täglicher Sprünge, Apple Health in beide Richtungen, BMI nach Alter, Region und Taille."
 lang: de
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# BMI Calculator: Weight Journal
+# BMI Rechner: Gewicht Im Trend
 
 *Dies ist eine Übersetzung. Weicht sie von der [englischen Fassung](../) ab, ist die englische Fassung maßgeblich.*
 
-**BMI Calculator: Weight Journal (auf Ihrem Home-Bildschirm „BMI Rechner“) ist ein Gewichtstagebuch und BMI-Rechner ohne Werbung und ohne Scham: ein Trend statt täglicher Sprünge, Apple Health in beide Richtungen, BMI nach Alter, Region und Taille, und jede Messung bringt einem unerschütterlichen Capybara einen Gast. Tragen Sie Ihr Gewicht mit wenigen Fingertipps ein oder lassen Sie das Ihre smarte Waage über Apple Health erledigen; sehen Sie den geglätteten Trend, die Veränderung der Woche und, wann Sie Ihr Ziel in diesem Tempo erreichen; blenden Sie jede Zahl aus, wann immer Sie möchten. Funktioniert offline, ohne Konto. Gemacht für das iPhone, auch für das iPhone Duo. Kostenloser Download; das Tagebuch öffnet sich mit einem Abo.**
+**BMI Rechner: Gewicht Im Trend (auf Ihrem Home-Bildschirm „BMI Rechner“) ist ein Gewichtstagebuch und BMI-Rechner ohne Werbung und ohne Scham: ein Trend statt täglicher Sprünge, Apple Health in beide Richtungen, BMI nach Alter, Region und Taille, und jede Messung bringt einem unerschütterlichen Capybara einen Gast. Tragen Sie Ihr Gewicht mit wenigen Fingertipps ein oder lassen Sie das Ihre smarte Waage über Apple Health erledigen; sehen Sie den geglätteten Trend, die Veränderung der Woche und, wann Sie Ihr Ziel in diesem Tempo erreichen; blenden Sie jede Zahl aus, wann immer Sie möchten. Funktioniert offline, ohne Konto. Gemacht für das iPhone, auch für das iPhone Duo. Kostenloser Download; das Tagebuch öffnet sich mit einem Abo.**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## So funktioniert es
 
@@ -65,19 +65,19 @@ Fragen, ein Problem oder eine Idee? Schreiben Sie an **7tam.official@gmail.com**
 
 Die App ist ein Gewichtstagebuch zur allgemeinen Information: Sie ist kein Medizinprodukt und gibt keine medizinische Beratung. BMI und gesunde Bereiche folgen der WHO, den Gesundheitsbehörden von Japan, Korea und Taiwan und der CDC für Personen unter 20 Jahren.
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
-  "alternateName": ["BMI Rechner", "Weight Diary"],
+  "name": "BMI Rechner: Gewicht Im Trend",
+  "alternateName": ["BMI Rechner", "Weight Diary", "BMI Calculator: Weight Journal"],
   "description": "Ein Gewichtstagebuch und BMI-Rechner ohne Werbung und ohne Scham: ein Trend statt täglicher Sprünge, Apple Health in beide Richtungen, BMI nach Alter, Region und Taille.",
   "url": "https://stanislau-malchanau.github.io/weight/de/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "de",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

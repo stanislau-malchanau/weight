@@ -1,17 +1,17 @@
 ---
-title: "BMI Calculator: Weight Journal（體重日記）"
+title: "體重日記：BMI計算與體重紀錄（體重日記）"
 description: "沒有廣告、不讓人羞愧的體重日記和 BMI 計算機：看趨勢而不是每天的波動，與 Apple「健康」雙向同步，BMI 依年齡、地區和腰圍判讀。"
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 lang: zh-Hant
 ---
 
-# BMI Calculator: Weight Journal（體重日記）
+# 體重日記：BMI計算與體重紀錄
 
 *本文為譯文。如與[英文版](../)不一致，以英文版為準。*
 
-**BMI Calculator: Weight Journal（在主畫面上顯示為「體重日記」）是一款沒有廣告、不讓人羞愧的體重日記和 BMI 計算機：看趨勢而不是每天的波動，與 Apple「健康」雙向同步，BMI 依年齡、地區和腰圍判讀，而且每量一次體重，就會有一位客人來找一隻處變不驚的水豚。點幾下就能記錄體重，或讓智慧體重計透過 Apple「健康」自動記錄；查看平滑後的趨勢、本週的變化，以及照目前速度何時能達成目標；隨時都能隱藏所有數字。離線也能用，不需要帳號。為 iPhone 打造，也支援 iPhone Duo。免費下載，日記透過訂閱開啟。**
+**體重日記：BMI計算與體重紀錄（在主畫面上顯示為「體重日記」）是一款沒有廣告、不讓人羞愧的體重日記和 BMI 計算機：看趨勢而不是每天的波動，與 Apple「健康」雙向同步，BMI 依年齡、地區和腰圍判讀，而且每量一次體重，就會有一位客人來找一隻處變不驚的水豚。點幾下就能記錄體重，或讓智慧體重計透過 Apple「健康」自動記錄；查看平滑後的趨勢、本週的變化，以及照目前速度何時能達成目標；隨時都能隱藏所有數字。離線也能用，不需要帳號。為 iPhone 打造，也支援 iPhone Duo。免費下載，日記透過訂閱開啟。**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## 使用方式
 
@@ -65,19 +65,19 @@ lang: zh-Hant
 
 本 App 是一本提供一般資訊的體重日記：它不是醫療器材，也不提供醫療建議。BMI 和健康範圍依據世界衛生組織、日本、韓國和台灣的衛生主管機關，以及未滿 20 歲者適用的 CDC 標準。
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
-  "alternateName": ["體重日記", "Weight Diary"],
+  "name": "體重日記：BMI計算與體重紀錄",
+  "alternateName": ["體重日記", "Weight Diary", "BMI Calculator: Weight Journal"],
   "description": "沒有廣告、不讓人羞愧的體重日記和 BMI 計算機：看趨勢而不是每天的波動，與 Apple「健康」雙向同步，BMI 依年齡、地區和腰圍判讀。",
   "url": "https://stanislau-malchanau.github.io/weight/zh-hant/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "zh-Hant",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

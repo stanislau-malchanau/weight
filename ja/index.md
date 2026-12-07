@@ -1,17 +1,17 @@
 ---
-title: "BMI Calculator: Weight Journal（体重日記）"
+title: "体重日記：体重管理とBMI計算（体重日記）"
 description: "広告なしで責めない、体重日記と BMI 計算機です。日々の増減ではなくトレンドを表示し、「ヘルスケア」と双方向に連携、年齢・地域・ウエストに合わせて BMI を読み解きます。"
 lang: ja
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# BMI Calculator: Weight Journal（体重日記）
+# 体重日記：体重管理とBMI計算
 
 *これは翻訳です。[英語版](../)と内容が異なる場合は、英語版が優先されます。*
 
-**BMI Calculator: Weight Journal（ホーム画面での表示名は「体重日記」）は、広告なしで責めない、体重日記と BMI 計算機です。日々の増減ではなくトレンドを表示し、「ヘルスケア」と双方向に連携、年齢・地域・ウエストに合わせて BMI を読み解きます。計測のたびに、動じないカピバラのもとへお客さんがやってきます。体重は数回のタップで記録でき、スマート体重計なら「ヘルスケア」経由で自動で記録されます。なめらかなトレンド、1週間の変化、このペースで目標に届く日がわかり、数字はいつでもすべて隠せます。オフラインで使え、アカウントも不要です。iPhone 向けに作られ、iPhone Duo にも対応しています。ダウンロードは無料で、日記はサブスクリプションでひらきます。**
+**体重日記：体重管理とBMI計算（ホーム画面での表示名は「体重日記」）は、広告なしで責めない、体重日記と BMI 計算機です。日々の増減ではなくトレンドを表示し、「ヘルスケア」と双方向に連携、年齢・地域・ウエストに合わせて BMI を読み解きます。計測のたびに、動じないカピバラのもとへお客さんがやってきます。体重は数回のタップで記録でき、スマート体重計なら「ヘルスケア」経由で自動で記録されます。なめらかなトレンド、1週間の変化、このペースで目標に届く日がわかり、数字はいつでもすべて隠せます。オフラインで使え、アカウントも不要です。iPhone 向けに作られ、iPhone Duo にも対応しています。ダウンロードは無料で、日記はサブスクリプションでひらきます。**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## 使い方
 
@@ -65,19 +65,19 @@ last_modified_at: 2026-12-06
 
 本アプリは一般的な情報のための体重日記です。医療機器ではなく、医療上の助言も行いません。BMI と健康的な範囲は、WHO、日本・韓国・台湾の保健当局、20歳未満については CDC の基準にもとづいています。
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
-  "alternateName": ["体重日記", "Weight Diary"],
+  "name": "体重日記：体重管理とBMI計算",
+  "alternateName": ["体重日記", "Weight Diary", "BMI Calculator: Weight Journal"],
   "description": "広告なしで責めない、体重日記と BMI 計算機です。日々の増減ではなくトレンドを表示し、「ヘルスケア」と双方向に連携、年齢・地域・ウエストに合わせて BMI を読み解きます。",
   "url": "https://stanislau-malchanau.github.io/weight/ja/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "ja",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

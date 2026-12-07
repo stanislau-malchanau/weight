@@ -1,14 +1,14 @@
 ---
 title: "BMI Calculator: Weight Journal"
 description: "A weight diary and BMI calculator without ads or shame: a trend instead of daily jumps, Apple Health both ways, BMI by age, region and waist."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # BMI Calculator: Weight Journal
 
 **BMI Calculator: Weight Journal (Weight Diary on your Home Screen) is a weight diary and BMI calculator without ads or shame: a trend instead of daily jumps, Apple Health both ways, BMI by age, region and waist, and every weigh-in brings a guest to an unflappable capybara. Log your weight in a few taps or let your smart scale do it through Apple Health; see the smoothed trend, the week's change and when you will reach your goal at this pace; hide every number whenever you like. Works offline, with no account. Made for iPhone, including iPhone Duo. Free to download; the diary opens with a subscription.**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## How it works
 
@@ -72,8 +72,6 @@ The app is a weight diary for general information: it is not a medical device an
 medical advice. BMI and healthy ranges follow the WHO, the health authorities of Japan, Korea and
 Taiwan, and the CDC for people under 20.
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -85,6 +83,8 @@ Taiwan, and the CDC for people under 20.
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "en",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

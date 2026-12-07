@@ -1,17 +1,17 @@
 ---
-title: "BMI Calculator: Weight Journal"
+title: "IMC Calculadora: Peso Em Dia"
 description: "Diário de peso e calculadora de IMC sem anúncios e sem julgamentos: tendência em vez de oscilações diárias, Saúde da Apple nos dois sentidos, IMC por idade, região e cintura."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 lang: pt
 ---
 
-# BMI Calculator: Weight Journal
+# IMC Calculadora: Peso Em Dia
 
 *Esta é uma tradução. Se ela divergir da [versão em inglês](../), prevalece a versão em inglês.*
 
-**O BMI Calculator: Weight Journal (Peso e IMC na sua Tela de Início) é um diário de peso e calculadora de IMC sem anúncios e sem julgamentos: tendência em vez de oscilações diárias, Saúde da Apple nos dois sentidos, IMC por idade, região e cintura, e cada pesagem traz uma visita para uma capivara imperturbável. Registre o seu peso em poucos toques ou deixe a sua balança inteligente fazer isso pela Saúde da Apple; veja a tendência suavizada, a mudança da semana e quando você vai chegar à sua meta nesse ritmo; oculte todos os números quando quiser. Funciona offline e sem conta. Feito para iPhone, incluindo o iPhone Duo. Download grátis; o diário abre com uma assinatura.**
+**O IMC Calculadora: Peso Em Dia (Peso e IMC na sua Tela de Início) é um diário de peso e calculadora de IMC sem anúncios e sem julgamentos: tendência em vez de oscilações diárias, Saúde da Apple nos dois sentidos, IMC por idade, região e cintura, e cada pesagem traz uma visita para uma capivara imperturbável. Registre o seu peso em poucos toques ou deixe a sua balança inteligente fazer isso pela Saúde da Apple; veja a tendência suavizada, a mudança da semana e quando você vai chegar à sua meta nesse ritmo; oculte todos os números quando quiser. Funciona offline e sem conta. Feito para iPhone, incluindo o iPhone Duo. Download grátis; o diário abre com uma assinatura.**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## Como funciona
 
@@ -65,19 +65,19 @@ Dúvidas, um problema ou uma ideia? Escreva para **7tam.official@gmail.com**. Re
 
 O app é um diário de peso para informação geral: ele não é um dispositivo médico e não dá aconselhamento médico. O IMC e as faixas saudáveis seguem a OMS, as autoridades de saúde do Japão, da Coreia e de Taiwan, e o CDC para pessoas com menos de 20 anos.
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
-  "alternateName": ["Weight Diary", "Peso e IMC"],
+  "name": "IMC Calculadora: Peso Em Dia",
+  "alternateName": ["Weight Diary", "Peso e IMC", "BMI Calculator: Weight Journal"],
   "description": "Diário de peso e calculadora de IMC sem anúncios e sem julgamentos: tendência em vez de oscilações diárias, Saúde da Apple nos dois sentidos, IMC por idade, região e cintura.",
   "url": "https://stanislau-malchanau.github.io/weight/pt/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "pt",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

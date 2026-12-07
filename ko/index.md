@@ -1,17 +1,17 @@
 ---
-title: "BMI Calculator: Weight Journal"
+title: "체중 기록장: 몸무게 기록 & BMI"
 description: "광고도 수치심도 없는 체중 기록장이자 BMI 계산기입니다. 하루 변동 대신 추세, Apple 건강 앱과 양방향 연동, 나이·지역·허리둘레를 반영한 BMI."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 lang: ko
 ---
 
-# BMI Calculator: Weight Journal
+# 체중 기록장: 몸무게 기록 & BMI
 
 *이 문서는 번역본입니다. [영어 원문](../)과 내용이 다를 경우 영어 원문이 우선합니다.*
 
-**BMI Calculator: Weight Journal(홈 화면 표시 이름 "체중 기록장")은 광고도 수치심도 없는 체중 기록장이자 BMI 계산기입니다. 하루 변동 대신 추세를 보여 주고, Apple 건강 앱과 양방향으로 연동되며, 나이, 지역, 허리둘레를 반영해 BMI를 읽고, 체중을 잴 때마다 태평한 카피바라에게 손님이 찾아옵니다. 몇 번의 탭으로 체중을 기록하거나 스마트 체중계가 Apple 건강 앱을 통해 기록하게 하세요. 매끄러운 추세, 한 주 동안의 변화, 지금 속도라면 언제 목표에 도달할지 확인하고, 원할 때마다 모든 숫자를 숨기세요. 오프라인에서도 작동하며 계정이 필요 없습니다. iPhone용으로 만들어졌으며 iPhone Duo도 지원합니다. 다운로드는 무료이며, 기록장은 구독으로 열립니다.**
+**체중 기록장: 몸무게 기록 & BMI(홈 화면 표시 이름 "체중 기록장")은 광고도 수치심도 없는 체중 기록장이자 BMI 계산기입니다. 하루 변동 대신 추세를 보여 주고, Apple 건강 앱과 양방향으로 연동되며, 나이, 지역, 허리둘레를 반영해 BMI를 읽고, 체중을 잴 때마다 태평한 카피바라에게 손님이 찾아옵니다. 몇 번의 탭으로 체중을 기록하거나 스마트 체중계가 Apple 건강 앱을 통해 기록하게 하세요. 매끄러운 추세, 한 주 동안의 변화, 지금 속도라면 언제 목표에 도달할지 확인하고, 원할 때마다 모든 숫자를 숨기세요. 오프라인에서도 작동하며 계정이 필요 없습니다. iPhone용으로 만들어졌으며 iPhone Duo도 지원합니다. 다운로드는 무료이며, 기록장은 구독으로 열립니다.**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## 사용 방법
 
@@ -65,19 +65,19 @@ lang: ko
 
 앱은 일반적인 정보를 위한 체중 기록장으로, 의료기기가 아니며 의학적 조언을 제공하지 않습니다. BMI와 건강 범위는 WHO, 일본, 한국, 대만의 보건 당국, 그리고 20세 미만은 CDC의 기준을 따릅니다.
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
-  "alternateName": ["체중 기록장", "Weight Diary"],
+  "name": "체중 기록장: 몸무게 기록 & BMI",
+  "alternateName": ["체중 기록장", "Weight Diary", "BMI Calculator: Weight Journal"],
   "description": "광고도 수치심도 없는 체중 기록장이자 BMI 계산기입니다. 하루 변동 대신 추세, Apple 건강 앱과 양방향 연동, 나이·지역·허리둘레를 반영한 BMI.",
   "url": "https://stanislau-malchanau.github.io/weight/ko/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "ko",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

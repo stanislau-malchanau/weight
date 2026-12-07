@@ -1,17 +1,17 @@
 ---
-title: "BMI Calculator: Weight Journal"
+title: "Calcul D'IMC: Carnet De Poids"
 description: "Un journal du poids et calculateur d’IMC sans pub et sans complexes : une tendance plutôt que les variations du jour, Apple Santé dans les deux sens, l’IMC selon l’âge, la région et le tour de taille."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 lang: fr
 ---
 
-# BMI Calculator: Weight Journal
+# Calcul D'IMC: Carnet De Poids
 
 *Ceci est une traduction. En cas de divergence avec la [version anglaise](../), la version anglaise prévaut.*
 
-**BMI Calculator: Weight Journal (Calcul d’IMC sur votre écran d’accueil) est un journal du poids et un calculateur d’IMC sans pub et sans complexes : une tendance plutôt que les variations du jour, Apple Santé dans les deux sens, l’IMC selon l’âge, la région et le tour de taille, et chaque pesée amène un invité à un capybara imperturbable. Notez votre poids en quelques gestes ou laissez votre balance connectée le faire via Apple Santé ; voyez la tendance lissée, l’évolution de la semaine et la date à laquelle vous atteindrez votre objectif à ce rythme ; masquez tous les chiffres quand vous le souhaitez. Fonctionne hors ligne, sans compte. Conçu pour l’iPhone, y compris l’iPhone Duo. Téléchargement gratuit ; le journal s’ouvre avec un abonnement.**
+**Calcul D'IMC: Carnet De Poids (Calcul d’IMC sur votre écran d’accueil) est un journal du poids et un calculateur d’IMC sans pub et sans complexes : une tendance plutôt que les variations du jour, Apple Santé dans les deux sens, l’IMC selon l’âge, la région et le tour de taille, et chaque pesée amène un invité à un capybara imperturbable. Notez votre poids en quelques gestes ou laissez votre balance connectée le faire via Apple Santé ; voyez la tendance lissée, l’évolution de la semaine et la date à laquelle vous atteindrez votre objectif à ce rythme ; masquez tous les chiffres quand vous le souhaitez. Fonctionne hors ligne, sans compte. Conçu pour l’iPhone, y compris l’iPhone Duo. Téléchargement gratuit ; le journal s’ouvre avec un abonnement.**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## Comment ça marche
 
@@ -65,19 +65,19 @@ Une question, un problème ou une idée ? Écrivez à **7tam.official@gmail.co
 
 L’app est un journal du poids à titre d’information générale : ce n’est pas un dispositif médical, et elle ne donne pas de conseils médicaux. L’IMC et les plages santé suivent l’OMS, les autorités de santé du Japon, de la Corée et de Taïwan, et les CDC pour les moins de 20 ans.
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
-  "alternateName": ["Weight Diary", "Calcul d’IMC"],
+  "name": "Calcul D'IMC: Carnet De Poids",
+  "alternateName": ["Weight Diary", "Calcul d’IMC", "BMI Calculator: Weight Journal"],
   "description": "Un journal du poids et calculateur d’IMC sans pub et sans complexes : une tendance plutôt que les variations du jour, Apple Santé dans les deux sens, l’IMC selon l’âge, la région et le tour de taille.",
   "url": "https://stanislau-malchanau.github.io/weight/fr/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "fr",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

@@ -1,17 +1,17 @@
 ---
-title: "BMI Calculator: Weight Journal"
+title: "体重日记：BMI计算器与体重管理"
 description: "一款没有广告、不评判的体重日记和 BMI 计算器：看趋势而不是每天的波动，与 Apple“健康”双向同步，按年龄、地区和腰围解读 BMI。"
 lang: zh-Hans
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# BMI Calculator: Weight Journal
+# 体重日记：BMI计算器与体重管理
 
 *本文为译文。如与[英文版](../)不一致，以英文版为准。*
 
-**BMI Calculator: Weight Journal（主屏幕上显示为“体重日记”）是一款没有广告、不评判的体重日记和 BMI 计算器：看趋势而不是每天的波动，与 Apple“健康”双向同步，按年龄、地区和腰围解读 BMI，而且每次称重都会给一只淡定的水豚带来一位客人。轻点几下即可记录体重，或者让您的智能体重秤通过 Apple“健康”自动记录；查看平滑后的趋势、本周的变化，以及按当前速度何时能达成目标；随时可以隐藏所有数字。离线可用，无需账户。为 iPhone 打造，也支持 iPhone Duo。免费下载，日记通过订阅开启。**
+**体重日记：BMI计算器与体重管理（主屏幕上显示为“体重日记”）是一款没有广告、不评判的体重日记和 BMI 计算器：看趋势而不是每天的波动，与 Apple“健康”双向同步，按年龄、地区和腰围解读 BMI，而且每次称重都会给一只淡定的水豚带来一位客人。轻点几下即可记录体重，或者让您的智能体重秤通过 Apple“健康”自动记录；查看平滑后的趋势、本周的变化，以及按当前速度何时能达成目标；随时可以隐藏所有数字。离线可用，无需账户。为 iPhone 打造，也支持 iPhone Duo。免费下载，日记通过订阅开启。**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## 使用方式
 
@@ -65,19 +65,19 @@ last_modified_at: 2026-12-06
 
 本 App 是一本提供一般信息的体重日记：它不是医疗器械，也不提供医疗建议。BMI 和健康范围依据世界卫生组织，日本、韩国和台湾的卫生主管机构，以及针对 20 岁以下人群的 CDC。
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
-  "alternateName": ["体重日记", "Weight Diary"],
+  "name": "体重日记：BMI计算器与体重管理",
+  "alternateName": ["体重日记", "Weight Diary", "BMI Calculator: Weight Journal"],
   "description": "一款没有广告、不评判的体重日记和 BMI 计算器：看趋势而不是每天的波动，与 Apple“健康”双向同步，按年龄、地区和腰围解读 BMI。",
   "url": "https://stanislau-malchanau.github.io/weight/zh-hans/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "zh-Hans",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

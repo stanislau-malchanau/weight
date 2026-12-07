@@ -1,17 +1,17 @@
 ---
-title: "BMI Calculator: Weight Journal - वज़न डायरी"
+title: "वज़न डायरी: BMI कैलकुलेटर - वज़न डायरी"
 description: "विज्ञापन और शर्मिंदगी के बिना वज़न डायरी और BMI कैलकुलेटर: रोज़ के उतार-चढ़ाव की जगह ट्रेंड, Apple सेहत के साथ दोनों तरफ़ सिंक, उम्र, क्षेत्र और कमर के हिसाब से BMI।"
 lang: hi
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# BMI Calculator: Weight Journal
+# वज़न डायरी: BMI कैलकुलेटर
 
 *यह एक अनुवाद है। अगर यह [अंग्रेज़ी संस्करण](../) से अलग हो, तो अंग्रेज़ी संस्करण मान्य होगा।*
 
-**BMI Calculator: Weight Journal (होम स्क्रीन पर "वज़न डायरी") विज्ञापन और शर्मिंदगी के बिना एक वज़न डायरी और BMI कैलकुलेटर है: रोज़ के उतार-चढ़ाव की जगह ट्रेंड, Apple सेहत (Apple Health) के साथ दोनों तरफ़ सिंक, उम्र, क्षेत्र और कमर के हिसाब से BMI, और हर एंट्री पर एक बेफ़िक्र कैपीबारा के पास एक मेहमान आता है। कुछ टैप में अपना वज़न दर्ज करें, या Apple सेहत के ज़रिए यह काम अपने स्मार्ट स्केल को करने दें; स्मूद किया गया ट्रेंड, हफ़्ते का बदलाव और यह देखें कि इस रफ़्तार से लक्ष्य कब पूरा होगा; जब चाहें, हर संख्या छिपा दें। ऑफ़लाइन चलता है, बिना किसी अकाउंट के। iPhone के लिए बना, iPhone Duo समेत। डाउनलोड मुफ़्त है; डायरी सब्सक्रिप्शन से खुलती है।**
+**वज़न डायरी: BMI कैलकुलेटर (होम स्क्रीन पर "वज़न डायरी") विज्ञापन और शर्मिंदगी के बिना एक वज़न डायरी और BMI कैलकुलेटर है: रोज़ के उतार-चढ़ाव की जगह ट्रेंड, Apple सेहत (Apple Health) के साथ दोनों तरफ़ सिंक, उम्र, क्षेत्र और कमर के हिसाब से BMI, और हर एंट्री पर एक बेफ़िक्र कैपीबारा के पास एक मेहमान आता है। कुछ टैप में अपना वज़न दर्ज करें, या Apple सेहत के ज़रिए यह काम अपने स्मार्ट स्केल को करने दें; स्मूद किया गया ट्रेंड, हफ़्ते का बदलाव और यह देखें कि इस रफ़्तार से लक्ष्य कब पूरा होगा; जब चाहें, हर संख्या छिपा दें। ऑफ़लाइन चलता है, बिना किसी अकाउंट के। iPhone के लिए बना, iPhone Duo समेत। डाउनलोड मुफ़्त है; डायरी सब्सक्रिप्शन से खुलती है।**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## यह कैसे काम करता है
 
@@ -65,19 +65,19 @@ last_modified_at: 2026-12-06
 
 ऐप आम जानकारी के लिए एक वज़न डायरी है: यह कोई मेडिकल डिवाइस नहीं है और कोई चिकित्सा सलाह नहीं देता। BMI और स्वस्थ रेंज WHO, जापान, कोरिया और ताइवान के स्वास्थ्य प्राधिकरणों, और 20 साल से कम उम्र के लोगों के लिए CDC के मानकों पर आधारित हैं।
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
-  "alternateName": ["Weight Diary", "वज़न डायरी"],
+  "name": "वज़न डायरी: BMI कैलकुलेटर",
+  "alternateName": ["Weight Diary", "वज़न डायरी", "BMI Calculator: Weight Journal"],
   "description": "विज्ञापन और शर्मिंदगी के बिना वज़न डायरी और BMI कैलकुलेटर: रोज़ के उतार-चढ़ाव की जगह ट्रेंड, Apple सेहत के साथ दोनों तरफ़ सिंक, उम्र, क्षेत्र और कमर के हिसाब से BMI।",
   "url": "https://stanislau-malchanau.github.io/weight/hi/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "hi",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

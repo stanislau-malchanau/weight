@@ -1,19 +1,19 @@
 ---
-title: "BMI Calculator: Weight Journal"
+title: "وزن ڈائری: BMI کیلکولیٹر"
 description: "اشتہار اور شرمندگی کے بغیر وزن کی ڈائری اور BMI کیلکولیٹر: روزانہ اتار چڑھاؤ کے بجائے ٹرینڈ، Apple Health کے ساتھ دونوں طرف سنک، عمر، علاقے اور کمر کے لحاظ سے BMI۔"
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 lang: ur
 ---
 
 <div dir="rtl" markdown="1">
 
-# BMI Calculator: Weight Journal
+# وزن ڈائری: BMI کیلکولیٹر
 
 *یہ ایک ترجمہ ہے۔ اگر یہ [انگریزی ورژن](../) سے مختلف ہو تو انگریزی ورژن ہی معتبر ہے۔*
 
-**BMI Calculator: Weight Journal (ہوم اسکرین پر "وزن ڈائری") اشتہار اور شرمندگی کے بغیر وزن کی ڈائری اور BMI کیلکولیٹر ہے: روزانہ اتار چڑھاؤ کے بجائے ٹرینڈ، Apple Health کے ساتھ دونوں طرف سنک، عمر، علاقے اور کمر کے لحاظ سے BMI، اور وزن کا ہر اندراج ٹھنڈے مزاج کی ایک کیپی بارا کے پاس ایک مہمان لاتا ہے۔ چند ٹیپ میں اپنا وزن درج کریں یا یہ کام Apple Health کے ذریعے اپنے اسمارٹ ترازو پر چھوڑ دیں؛ ہموار ٹرینڈ، ہفتے کی تبدیلی اور یہ دیکھیں کہ اس رفتار سے ہدف کب پورا ہوگا؛ جب چاہیں ہر نمبر چھپا دیں۔ آف لائن چلتی ہے، کسی اکاؤنٹ کے بغیر۔ iPhone کے لیے بنی، iPhone Duo سمیت۔ ڈاؤن لوڈ مفت ہے؛ ڈائری سبسکرپشن سے کھلتی ہے۔**
+**وزن ڈائری: BMI کیلکولیٹر (ہوم اسکرین پر "وزن ڈائری") اشتہار اور شرمندگی کے بغیر وزن کی ڈائری اور BMI کیلکولیٹر ہے: روزانہ اتار چڑھاؤ کے بجائے ٹرینڈ، Apple Health کے ساتھ دونوں طرف سنک، عمر، علاقے اور کمر کے لحاظ سے BMI، اور وزن کا ہر اندراج ٹھنڈے مزاج کے ایک کیپی بارا کے پاس ایک مہمان لاتا ہے۔ چند ٹیپ میں اپنا وزن درج کریں یا یہ کام Apple Health کے ذریعے اپنے اسمارٹ ترازو پر چھوڑ دیں؛ ہموار ٹرینڈ، ہفتے کی تبدیلی اور یہ دیکھیں کہ اس رفتار سے ہدف کب پورا ہوگا؛ جب چاہیں ہر نمبر چھپا دیں۔ آف لائن چلتی ہے، کسی اکاؤنٹ کے بغیر۔ iPhone کے لیے بنی، iPhone Duo سمیت۔ ڈاؤن لوڈ مفت ہے؛ ڈائری سبسکرپشن سے کھلتی ہے۔**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## یہ کیسے کام کرتی ہے
 
@@ -69,19 +69,19 @@ lang: ur
 
 </div>
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
-  "alternateName": ["Weight Diary", "وزن ڈائری"],
+  "name": "وزن ڈائری: BMI کیلکولیٹر",
+  "alternateName": ["Weight Diary", "وزن ڈائری", "BMI Calculator: Weight Journal"],
   "description": "اشتہار اور شرمندگی کے بغیر وزن کی ڈائری اور BMI کیلکولیٹر: روزانہ اتار چڑھاؤ کے بجائے ٹرینڈ، Apple Health کے ساتھ دونوں طرف سنک، عمر، علاقے اور کمر کے لحاظ سے BMI۔",
   "url": "https://stanislau-malchanau.github.io/weight/ur/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "ur",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }

@@ -1,19 +1,19 @@
 ---
-title: "BMI Calculator: Weight Journal"
+title: "الوزن المثالي: حاسبة BMI"
 description: "دفتر للوزن وحاسبة لمؤشر كتلة الجسم بلا إعلانات ولا إحراج: اتجاه بدل تقلبات اليوم، ومزامنة مع «صحتي» من Apple قراءةً وكتابةً، ومؤشر كتلة الجسم حسب العمر والمنطقة والخصر."
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 lang: ar
 ---
 
 <div dir="rtl" markdown="1">
 
-# BMI Calculator: Weight Journal
+# الوزن المثالي: حاسبة BMI
 
 *هذه ترجمة. إذا اختلفت عن [النسخة الإنجليزية](../)، فالنسخة الإنجليزية هي المعتمدة.*
 
-**تطبيق BMI Calculator: Weight Journal (يظهر باسم «الوزن المثالي» على الشاشة الرئيسية) دفتر للوزن وحاسبة لمؤشر كتلة الجسم بلا إعلانات ولا إحراج: اتجاه بدل تقلبات اليوم، ومزامنة مع «صحتي» من Apple قراءةً وكتابةً، ومؤشر كتلة الجسم حسب العمر والمنطقة والخصر، ومع كل قياس يأتي ضيف إلى كابيبارا لا يهزّها شيء. يمكن تسجيل الوزن ببضع لمسات أو ترك الميزان الذكي يسجّله عبر «صحتي»؛ ورؤية الاتجاه المُمهَّد، وتغيّر الأسبوع، وموعد بلوغ الهدف بهذه الوتيرة؛ وإخفاء كل الأرقام متى شئت. يعمل دون إنترنت ودون حساب. مصمم لـ iPhone، بما فيه iPhone Duo. التنزيل مجاني، ويُفتح الدفتر باشتراك.**
+**تطبيق الوزن المثالي: حاسبة BMI (يظهر باسم «الوزن المثالي» على الشاشة الرئيسية) دفتر للوزن وحاسبة لمؤشر كتلة الجسم بلا إعلانات ولا إحراج: اتجاه بدل تقلبات اليوم، ومزامنة مع «صحتي» من Apple قراءةً وكتابةً، ومؤشر كتلة الجسم حسب العمر والمنطقة والخصر، ومع كل قياس يأتي ضيف إلى كابيبارا لا يهزّه شيء. يمكن تسجيل الوزن ببضع لمسات أو ترك الميزان الذكي يسجّله عبر «صحتي»؛ ورؤية الاتجاه المُمهَّد، وتغيّر الأسبوع، وموعد بلوغ الهدف بهذه الوتيرة؛ وإخفاء كل الأرقام متى شئت. يعمل دون إنترنت ودون حساب. مصمم لـ iPhone، بما فيه iPhone Duo. التنزيل مجاني، ويُفتح الدفتر باشتراك.**
 
-<!-- App Store link: stage 16 -->
+[App Store](https://apps.apple.com/app/id6840687482)
 
 ## كيف يعمل
 
@@ -69,19 +69,19 @@ lang: ar
 
 </div>
 
-<!-- App Store link: stage 16 (add "downloadUrl" and "sameAs" with https://apps.apple.com/app/id<Apple ID> to MobileApplication below) -->
-
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  "name": "BMI Calculator: Weight Journal",
+  "name": "الوزن المثالي: حاسبة BMI",
   "alternateName": "الوزن المثالي",
   "description": "دفتر للوزن وحاسبة لمؤشر كتلة الجسم بلا إعلانات ولا إحراج: اتجاه بدل تقلبات اليوم، ومزامنة مع «صحتي» من Apple قراءةً وكتابةً، ومؤشر كتلة الجسم حسب العمر والمنطقة والخصر.",
   "url": "https://stanislau-malchanau.github.io/weight/ar/",
   "operatingSystem": "iOS 26",
   "applicationCategory": "HealthApplication",
   "inLanguage": "ar",
+  "downloadUrl": "https://apps.apple.com/app/id6840687482",
+  "sameAs": ["https://apps.apple.com/app/id6840687482"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "author": { "@type": "Person", "name": "Stanislau Malchanau" }
 }
