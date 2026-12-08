@@ -1,7 +1,7 @@
 ---
 title: "Calcul D'IMC: Carnet De Poids"
 description: "Un journal du poids et calculateur d’IMC sans pub et sans complexes : une tendance plutôt que les variations du jour, Apple Santé dans les deux sens, l’IMC selon l’âge, la région et le tour de taille."
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 lang: fr
 ---
 
@@ -9,7 +9,7 @@ lang: fr
 
 *Ceci est une traduction. En cas de divergence avec la [version anglaise](../), la version anglaise prévaut.*
 
-**Calcul D'IMC: Carnet De Poids (Calcul d’IMC sur votre écran d’accueil) est un journal du poids et un calculateur d’IMC sans pub et sans complexes : une tendance plutôt que les variations du jour, Apple Santé dans les deux sens, l’IMC selon l’âge, la région et le tour de taille, et chaque pesée amène un invité à un capybara imperturbable. Notez votre poids en quelques gestes ou laissez votre balance connectée le faire via Apple Santé ; voyez la tendance lissée, l’évolution de la semaine et la date à laquelle vous atteindrez votre objectif à ce rythme ; masquez tous les chiffres quand vous le souhaitez. Fonctionne hors ligne, sans compte. Conçu pour l’iPhone, y compris l’iPhone Duo. Téléchargement gratuit ; le journal s’ouvre avec un abonnement.**
+**Calcul D'IMC: Carnet De Poids (Calcul d’IMC sur votre écran d’accueil) est un journal du poids et un calculateur d’IMC sans pub et sans complexes : une tendance plutôt que les variations du jour, Apple Santé dans les deux sens, l’IMC selon l’âge, la région et le tour de taille, et chaque pesée amène un invité à un capybara imperturbable. Notez votre poids en quelques gestes ou laissez votre balance connectée le faire via Apple Santé ; voyez la tendance lissée, l’évolution de la semaine et la date à laquelle vous atteindrez votre objectif à ce rythme ; masquez tous les chiffres quand vous le souhaitez. Fonctionne hors ligne, sans compte. Conçu pour l’iPhone, y compris l’iPhone Duo. Téléchargement gratuit ; le journal s’ouvre avec un abonnement.**
 
 [App Store](https://apps.apple.com/app/id6840687482)
 

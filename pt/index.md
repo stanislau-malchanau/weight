@@ -1,7 +1,7 @@
 ---
 title: "IMC Calculadora: Peso Em Dia"
 description: "Diário de peso e calculadora de IMC sem anúncios e sem julgamentos: tendência em vez de oscilações diárias, Saúde da Apple nos dois sentidos, IMC por idade, região e cintura."
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 lang: pt
 ---
 
@@ -9,7 +9,7 @@ lang: pt
 
 *Esta é uma tradução. Se ela divergir da [versão em inglês](../), prevalece a versão em inglês.*
 
-**O IMC Calculadora: Peso Em Dia (Peso e IMC na sua Tela de Início) é um diário de peso e calculadora de IMC sem anúncios e sem julgamentos: tendência em vez de oscilações diárias, Saúde da Apple nos dois sentidos, IMC por idade, região e cintura, e cada pesagem traz uma visita para uma capivara imperturbável. Registre o seu peso em poucos toques ou deixe a sua balança inteligente fazer isso pela Saúde da Apple; veja a tendência suavizada, a mudança da semana e quando você vai chegar à sua meta nesse ritmo; oculte todos os números quando quiser. Funciona offline e sem conta. Feito para iPhone, incluindo o iPhone Duo. Download grátis; o diário abre com uma assinatura.**
+**IMC Calculadora: Peso Em Dia (Peso e IMC na sua Tela de Início) é um diário de peso e calculadora de IMC sem anúncios e sem julgamentos: tendência em vez de oscilações diárias, Saúde da Apple nos dois sentidos, IMC por idade, região e cintura, e cada pesagem traz uma visita para uma capivara imperturbável. Registre o seu peso em poucos toques ou deixe a sua balança inteligente fazer isso pela Saúde da Apple; veja a tendência suavizada, a mudança da semana e quando você vai chegar à sua meta nesse ritmo; oculte todos os números quando quiser. Funciona offline e sem conta. Feito para iPhone, incluindo o iPhone Duo. Download grátis; o diário abre com uma assinatura.**
 
 [App Store](https://apps.apple.com/app/id6840687482)
 
