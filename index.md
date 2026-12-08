@@ -1,7 +1,7 @@
 ---
 title: "BMI Calculator: Weight Journal"
 description: "A weight diary and BMI calculator without ads or shame: a trend instead of daily jumps, Apple Health both ways, BMI by age, region and waist."
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # BMI Calculator: Weight Journal
@@ -64,7 +64,7 @@ message, usually within two days.
 - **Deleted something by mistake?** It waits 30 days in Settings > Recently Deleted.
 - **Your weight** stays on your device and in Apple Health. We cannot see it.
 
-[Compared with other apps](compare) · [Privacy Policy](privacy) · [Terms of Use](terms)
+[Compared with other apps](compare) · [Press kit](press) · [Privacy Policy](privacy) · [Terms of Use](terms)
 
 [Deutsch](de/) · [Français](fr/) · [Español](es/) · [Português](pt/) · [Русский](ru/) · [日本語](ja/) · [한국어](ko/) · [简体中文](zh-hans/) · [繁體中文](zh-hant/) · [हिन्दी](hi/) · [বাংলা](bn/) · [العربية](ar/) · [اردو](ur/)
 
