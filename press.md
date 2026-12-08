@@ -6,7 +6,7 @@ last_modified_at: 2026-12-08
 
 # BMI Calculator: Weight Journal press kit
 
-**BMI Calculator: Weight Journal (Weight Diary on the Home Screen) is a weight diary and BMI calculator without ads or shame: a trend instead of daily jumps, Apple Health both ways, BMI by age, region and waist, and every weigh-in brings a guest to an unflappable capybara. Works offline, with no account. Made for iPhone, including iPhone Duo. Free to download; the diary opens with a subscription.**
+**BMI Calculator: Weight Journal (Weight Diary on your Home Screen) is a weight diary and BMI calculator without ads or shame: a trend instead of daily jumps, Apple Health both ways, BMI by age, region and waist, and every weigh-in brings a guest to an unflappable capybara. Works offline, with no account. Made for iPhone, including iPhone Duo. Free to download; the diary opens with a subscription.**
 
 - App Store: https://apps.apple.com/app/id6840687482
 - Developer: Stanislau Malchanau, contact **7tam.official@gmail.com**
